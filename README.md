@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Tariq Jameel 👋
-### 💻 Co-Founder &Editor-in-chief @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
+### 💻 Co-Founder & Editor-in-chief @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
 **BS Computer Engineering  @ [CECOS University](https://www.cecos.edu.pk/)**
 
 [![Website](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
