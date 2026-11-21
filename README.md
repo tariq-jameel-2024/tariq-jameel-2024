@@ -24,7 +24,7 @@
 
 I am a design-minded **Full-Stack Developer** and **Computer Engineer** at [CECOS University of IT & Emerging Sciences](https://www.cecos.edu.pk/) (2024 – 2028) based in Peshawar, Pakistan.
 "Co-Founder & Editor-in-Chief" 
-As the  of [xSypher](https://xsypher.com)**, I drive full-stack web engineering, modern digital transformation, and AI automation workflows. My engineering focus bridges modern software architecture with a strong emphasis on **cybersecurity**, building scalable web applications with security-first foundations, resilient APIs, and interactive UI/UX.
+of [xSypher](https://xsypher.com)**, I drive full-stack web engineering, modern digital transformation, and AI automation workflows. My engineering focus bridges modern software architecture with a strong emphasis on **cybersecurity**, building scalable web applications with security-first foundations, resilient APIs, and interactive UI/UX.
 
 - 🎓 **Education:** BS in Computer Engineering (2024 – 2028) @ [CECOS University](https://www.cecos.edu.pk/)
 - 🏢 **Leadership:** Co-Founder @ **[xSypher](https://xsypher.com)** — independent technology news
@@ -56,7 +56,12 @@ As the  of [xSypher](https://xsypher.com)**, I drive full-stack web engineering,
   <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
+### 🤖 AI & Python Development
 
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Gemini](https://img.shields.io/badge/GEMINI_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ### 🛡️ Cybersecurity & Core Systems
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux" />
