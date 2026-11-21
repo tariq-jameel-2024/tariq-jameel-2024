@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Tariq Jameel 👋
-### 💻 Co-Founder & Editor-in-chief @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
+### 💻"Co-Founder & Editor-in-Chief"of @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
 **BS Computer Engineering  @ [CECOS University](https://www.cecos.edu.pk/)**
 
 [![Website](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
@@ -23,8 +23,8 @@
 ## 👨‍💻 About Me
 
 I am a design-minded **Full-Stack Developer** and **Computer Engineer** at [CECOS University of IT & Emerging Sciences](https://www.cecos.edu.pk/) (2024 – 2028) based in Peshawar, Pakistan.
-
-As the **Co-Founder &Editor-in-chief of [xSypher](https://xsypher.com)**, I drive full-stack web engineering, modern digital transformation, and AI automation workflows. My engineering focus bridges modern software architecture with a strong emphasis on **cybersecurity**, building scalable web applications with security-first foundations, resilient APIs, and interactive UI/UX.
+"Co-Founder & Editor-in-Chief" 
+As the  of [xSypher](https://xsypher.com)**, I drive full-stack web engineering, modern digital transformation, and AI automation workflows. My engineering focus bridges modern software architecture with a strong emphasis on **cybersecurity**, building scalable web applications with security-first foundations, resilient APIs, and interactive UI/UX.
 
 - 🎓 **Education:** BS in Computer Engineering (2024 – 2028) @ [CECOS University](https://www.cecos.edu.pk/)
 - 🏢 **Leadership:** Co-Founder @ **[xSypher](https://xsypher.com)** — independent technology news
