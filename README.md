@@ -22,14 +22,12 @@
 
 ## 👨‍💻 About Me
 
-I am a design-minded **Full-Stack Developer** and **Computer Engineer** at [CECOS University of IT & Emerging Sciences](https://www.cecos.edu.pk/) (2024 – 2028) based in Peshawar, Pakistan.
-"Co-Founder & Editor-in-Chief" 
-of [xSypher](https://xsypher.com)**, I drive full-stack web engineering, modern digital transformation, and AI automation workflows. My engineering focus bridges modern software architecture with a strong emphasis on **cybersecurity**, building scalable web applications with security-first foundations, resilient APIs, and interactive UI/UX.
+I am a **Full-Stack Developer** and **BS Computer Engineering student** at [CECOS University of IT & Emerging Sciences](https://cecos.edu.pk) (2024 – 2028), based in Peshawar, Pakistan. As **Co-Founder & Editor-in-Chief of [xSypher](https://xsypher.com)**, I lead editorial coverage on cybersecurity and emerging technology while building full-stack web applications and Python software tools.
 
-- 🎓 **Education:** BS in Computer Engineering (2024 – 2028) @ [CECOS University](https://www.cecos.edu.pk/)
-- 🏢 **Leadership:** Co-Founder @ **[xSypher](https://xsypher.com)** — independent technology news
-- 💻 **Core Focus:** Full-Stack Web Development, Next.js / React 19, TypeScript, Node.js & API Engineering
-- 🛡️ **Cybersecurity Interests:** Kali Linux, Network Architecture, Secure System Administration, and Hardening
+- 🎓 **Education:** BS in Computer Engineering (2024 – 2028) at [CECOS University](https://cecos.edu.pk)
+- 🏢 **Leadership:** Co-Founder & Editor-in-Chief at [xSypher](https://xsypher.com) — independent technology & cybersecurity news
+- 💻 **Core Focus:** Full-Stack Web Development, Python, JavaScript/TypeScript, C++, and API Development
+- 🛡️ **Cybersecurity Interests:** Kali Linux, Computer Networking, and Secure System Administration
 - 📍 **Location:** Peshawar, Pakistan
 
 ---
