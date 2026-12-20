@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Tariq Jameel 👋
-### 💻"Co-Founder & Editor-in-Chief"of @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
+### 💻Co-Founder & Editor-in-Chief at @ [xSypher](https://xsypher.com) · Full-Stack Web Developer · Cybersecurity Enthusiast
 **BS Computer Engineering  @ [CECOS University](https://www.cecos.edu.pk/)**
 
 [![Website](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
@@ -18,7 +18,6 @@
 </p>
 
 </div>
----
 
 ## 👨‍💻 About Me
 
@@ -29,8 +28,6 @@ I am a **Full-Stack Developer** and **BS Computer Engineering student** at [CECO
 - 💻 **Core Focus:** Full-Stack Web Development, Python, JavaScript/TypeScript, C++, and API Development
 - 🛡️ **Cybersecurity Interests:** Kali Linux, Computer Networking, and Secure System Administration
 - 📍 **Location:** Peshawar, Pakistan
-
----
 
 ## 🛠️ Tech Stack & Skills
 
@@ -52,14 +49,13 @@ I am a **Full-Stack Developer** and **BS Computer Engineering student** at [CECO
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
+  
 ### 🤖 AI & Python Development
 
 ![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Gemini](https://img.shields.io/badge/GEMINI_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
 ### 🛡️ Cybersecurity & Core Systems
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux" />
