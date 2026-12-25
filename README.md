@@ -5,8 +5,10 @@
 **BS Computer Engineering  @ [CECOS University](https://www.cecos.edu.pk/)**
 
 [![Website](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq_Jameel-dev?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tariq-jameel-4392a8370)
-[![Email](https://img.shields.io/badge/Email-jameeltari2619@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jameeltari2619@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq_Jameel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tariq-jameel-dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel-dev.vercel.app)
+
+
 
 <p align="center">
   <a href="#-about-me">About Me</a> •
@@ -106,22 +108,16 @@ I am a **Full-Stack Developer** and **BS Computer Engineering student** at [CECO
 ## 📫 Connect With Me
 
 Feel free to reach out for collaborations, full-stack web engineering, or cybersecurity discussions:
+<div align="center">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq_Jameel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tariq-jameel-dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel-dev.vercel.app)
+[![xSypher](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
+[![GitHub](https://img.shields.io/badge/GitHub-tariq--jameel--2024-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tariq-jameel-2024)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tariq-jameel-4392a8370" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:jameeltari2619@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://xsypher.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  </a>
-  <a href="https://github.com/tariq-jameel-2024">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+</div>
+
+
 
 <div align="center">
   <sub>Designed & engineered by <b>Tariq Jameel</b>. Powered by GitHub.</sub>
