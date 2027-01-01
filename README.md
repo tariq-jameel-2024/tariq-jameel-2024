@@ -112,7 +112,8 @@ Feel free to reach out for collaborations, full-stack web engineering, or cybers
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq_Jameel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tariq-jameel-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel.xsypher.com/
+)
 [![xSypher](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
 [![GitHub](https://img.shields.io/badge/GitHub-tariq--jameel--2024-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tariq-jameel-2024)
 
