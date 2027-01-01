@@ -6,7 +6,8 @@
 
 [![Website](https://img.shields.io/badge/Website-xsypher.com-00C49F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xsypher.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tariq_Jameel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tariq-jameel-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel.xsypher.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tariqjameel--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tariqjameel.xsypher.com/
+)
 
 
 
